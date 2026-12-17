@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "cngym",
+  "version": "1.0.0",
+  "name": "一拳健身房",
+  "description": "Blender精模3D哑铃摆放地上，右键切正面第二人称实时举铁 + 完美发力区增肌小游戏 + 4阶空手左键质变（撞碎墙→拳风穿山→一拳血雾）与手臂肉眼变壮！",
+  "authors": ["没钱买面包のcn"],
+  "license": "MIT",
+  "icon": "assets/cngym/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.cngym.shell.GymShellMod"],
+    "client": ["com.cngym.shell.GymShellMod"],
+    "modmenu": ["com.cngym.shell.GymModMenuIntegration"]
+  },
+  "mixins": [
+    "cngym.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "minecraft": "~1.20.4",
+    "java": ">=17"
+  },
+  "suggests": {
+    "cnhub": "*"
+  }
+}
