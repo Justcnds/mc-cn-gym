@@ -2,8 +2,8 @@ import os
 import shutil
 from PIL import Image, ImageDraw
 
-RES_ROOT = r"E:\cursorProject\mc-cn-gym\src\shell\resources\assets\cngym"
-HUB_ICONS = r"E:\cursorProject\mc-cn-hub\src\shell\resources\assets\cnhub\textures\gui\icons"
+RES_ROOT = r"src\shell\resources\assets\cngym"
+HUB_ICONS = r"..\\mc-cn-hub\\src\shell\resources\assets\cnhub\textures\gui\icons"
 GUI_DIR = os.path.join(RES_ROOT, "textures", "gui")
 ITEM_DIR = os.path.join(RES_ROOT, "textures", "item")
 ENT_DIR = os.path.join(RES_ROOT, "textures", "entity")

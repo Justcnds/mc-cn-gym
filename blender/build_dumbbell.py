@@ -4,7 +4,7 @@ import math
 import os
 from mathutils import Matrix
 
-PROJECT = r"E:\cursorProject\mc-cn-gym"
+PROJECT = r"."
 BLEND_OUT = os.path.join(PROJECT, "blender", "dumbbell.blend")
 PREVIEW_OUT = os.path.join(PROJECT, "blender", "dumbbell_preview.png")
 OBJ_OUT = os.path.join(PROJECT, "src", "shell", "resources", "assets", "cngym", "models", "obj", "dumbbell.obj")

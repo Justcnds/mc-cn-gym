@@ -201,7 +201,7 @@ public class GymShellMod implements ModInitializer, ClientModInitializer {
     }
 
     private static Path resolveHotJarPath() {
-        Path dev = Path.of("E:\\cursorProject\\mc-cn-gym\\build\\libs\\mc-cn-gym-hot.jar");
+        Path dev = Path.of("build\\libs\\mc-cn-gym-hot.jar");
         if (Files.isRegularFile(dev)) return dev;
         Path cfgDir = FabricLoader.getInstance().getConfigDir().resolve("cngym");
         Path staged = cfgDir.resolve("hot.jar");
